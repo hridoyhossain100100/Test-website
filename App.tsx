@@ -5,7 +5,7 @@
 */
 
 import React, { useState, useEffect } from 'react';
-import { NetworkScene, IPAssetScene } from './components/QuantumScene';
+import { NetworkScene, IPAssetScene } from './QuantumScene';
 import { IPGraphDiagram, ProtocolStackDiagram, GrowthMetricDiagram } from './components/Diagrams';
 import { ArrowDown, Menu, X, BookOpen, ExternalLink } from 'lucide-react';
 
