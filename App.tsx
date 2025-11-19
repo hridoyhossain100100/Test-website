@@ -5,8 +5,8 @@
 */
 
 import React, { useState, useEffect } from 'react';
-import { NetworkScene, IPAssetScene } from './QuantumScene';
-import { IPGraphDiagram, ProtocolStackDiagram, GrowthMetricDiagram } from './components/Diagrams';
+import { NetworkScene, IPAssetScene } from './components/QuantumScene';
+import { IPGraphDiagram, ProtocolStackDiagram, GrowthMetricDiagram } from './Diagrams';
 import { ArrowDown, Menu, X, BookOpen, ExternalLink } from 'lucide-react';
 
 const TeamCard = ({ name, role, delay }: { name: string, role: string, delay: string }) => {
